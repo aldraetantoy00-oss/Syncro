@@ -1,0 +1,30 @@
+<ion-app>
+  <ion-router-outlet></ion-router-outlet>
+
+  <ion-tabs>
+    <ion-tab-bar slot="bottom">
+
+      <ion-tab-button tab="dashboard" href="/dashboard">
+        <ion-icon name="home"></ion-icon>
+        <ion-label>Dashboard</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button tab="status" href="/status">
+        <ion-icon name="checkmark-done"></ion-icon>
+        <ion-label>Status</ion-label>
+      </ion-tab-button>
+
+
+      <ion-tab-button tab="notifications" href="/notifications">
+        <ion-icon name="notifications"></ion-icon>
+        <ion-label>Notifications</ion-label>
+      </ion-tab-button>
+
+      <ion-tab-button tab="profile" href="/profile">
+        <ion-icon name="person"></ion-icon>
+        <ion-label>Profile</ion-label>
+      </ion-tab-button>
+
+    </ion-tab-bar>
+  </ion-tabs>
+</ion-app>

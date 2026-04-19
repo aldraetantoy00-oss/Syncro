@@ -1,0 +1,21 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="profile-card">
+    <div class="profile-header"></div>
+    <div class="profile-container">
+      <ion-avatar>
+        <img *ngIf="user.avatar; else defaultAvatar" [src]="user.avatar" alt="Avatar">
+        <ng-template #defaultAvatar>
+          <ion-icon name="person-circle" style="font-size: 80px;"></ion-icon>
+        </ng-template>
+      </ion-avatar>
+      <h2>{{ user.name }}</h2>
+      <p>{{ user.email }}</p>
+    </div>
+  </div>
+</ion-content>

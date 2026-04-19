@@ -1,0 +1,49 @@
+<ion-header>
+  <ion-toolbar style="--background:#2e7d32; color:white;">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+      <ion-back-button defaultHref="/dashboard"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Submit a Post</ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content class="ion-padding">
+
+  <!-- TITLE -->
+  <ion-item lines="none">
+    <ion-label position="stacked">Title</ion-label>
+    <ion-input fill="outline" [(ngModel)]="title"></ion-input>
+  </ion-item>
+
+  <!-- DETAILS -->
+  <ion-item lines="none">
+    <ion-label position="stacked">Details</ion-label>
+    <ion-textarea fill="outline" rows="4" [(ngModel)]="details"></ion-textarea>
+  </ion-item>
+
+  <!-- IMAGE -->
+  <ion-item lines="none">
+    <ion-label position="stacked">Upload Image</ion-label>
+    <input type="file" (change)="onFileSelected($event)" />
+  </ion-item>
+
+  <!-- PREVIEW -->
+  <div *ngIf="imagePreview" class="preview">
+    <img [src]="imagePreview" />
+  </div>
+
+  <!-- TONE -->
+  <ion-label class="tone-label">Tone</ion-label>
+
+  <div class="tone-group">
+    <button [class.active]="tone==='Informative'" (click)="tone='Informative'">Informative</button>
+    <button [class.active]="tone==='Casual'" (click)="tone='Casual'">Casual</button>
+    <button [class.active]="tone==='Formal'" (click)="tone='Formal'">Formal</button>
+  </div>
+
+  <!-- SUBMIT -->
+  <ion-button expand="block" class="submit-btn" (click)="submit()">
+    Submit Post
+  </ion-button>
+
+</ion-content>

@@ -1,0 +1,46 @@
+<ion-header>
+  <ion-toolbar class="header">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+      <ion-back-button defaultHref="/dashboard"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Status Tracker</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="bg">
+
+  <div class="wrapper">
+
+    <ion-item-sliding *ngFor="let post of postService.posts">
+      <ion-item lines="none" class="card-item">
+        <div class="card">
+          <div class="top">
+            <div class="title-img-group">
+              <ng-container *ngIf="post.image">
+                <img [src]="post.image" alt="Post image" class="post-img" />
+              </ng-container>
+              <div>
+                <div class="title">{{ post.title || 'Untitled' }}</div>
+                <div class="desc" *ngIf="post.details">{{ post.details }}</div>
+              </div>
+            </div>
+            <div class="right-group">
+              <button class="status clickable" [ngClass]="getStatusClass(post.status)" (click)="next(post)" title="Move Next Step">
+                {{ post.status }}
+              </button>
+            </div>
+          </div>
+          <div class="progress"></div>
+        </div>
+      </ion-item>
+      <ion-item-options side="end">
+        <ion-item-option color="danger" (click)="delete(post)">
+          <ion-icon name="trash-outline" slot="icon-only"></ion-icon>
+        </ion-item-option>
+      </ion-item-options>
+    </ion-item-sliding>
+
+  </div>
+
+</ion-content>

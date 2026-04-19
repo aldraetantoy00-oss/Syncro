@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar style="--background:#2e7d32; color:white;">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Notifications</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item *ngFor="let post of postService.posts" class="notif-item">
+
+    <!-- 🔔 ICON -->
+    <ion-icon
+      [name]="getIcon(post.status)"
+      [color]="getColor(post.status)"
+      slot="start">
+    </ion-icon>
+
+    <!-- TEXT -->
+    <ion-label>
+      <div class="title">
+        {{ post.title }} is now {{ post.status }}
+      </div>
+      <p class="time">Just now</p>
+    </ion-label>
+
+  </ion-item>
+
+</ion-content>

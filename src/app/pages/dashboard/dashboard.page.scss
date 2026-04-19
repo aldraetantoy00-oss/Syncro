@@ -1,0 +1,93 @@
+.dashboard {
+  --background: #f4f6f5;
+}
+
+/* GREETING */
+.greeting h2 {
+  margin-bottom: 10px;
+}
+
+/* TOP CARD */
+.top-card {
+  background: #2e7d32;
+  color: white;
+  padding: 16px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* TEXT */
+.top-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.news-item p {
+  margin: 2px 0;
+  font-size: 12px;
+}
+
+.news-item small {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+/* DIVIDER */
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+  margin: 10px 0;
+}
+
+/* BUTTONS */
+.top-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-outline {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+.btn-solid {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  background: white;
+  color: #2e7d32;
+  border: none;
+}
+
+/* ACTION LIST */
+.actions-card {
+  background: white;
+  border-radius: 16px;
+  margin-top: 20px;
+  padding: 8px;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.action-item:last-child {
+  border-bottom: none;
+}
+
+.action-item ion-icon:first-child {
+  margin-right: 10px;
+  color: #2e7d32;
+}
+
+.action-item span {
+  flex: 1;
+}
